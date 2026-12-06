@@ -68,4 +68,4 @@ The package is also available in zip format: [nv_fr_v0.1.2.zip](https://github.c
 
 This is Open Source software, and the *nv_fr* plugin is licensed under GPLv3. See the
 [GNU General Public License website](https://www.gnu.org/licenses/gpl-3.0.en.html) for more
-details, or consult the [LICENSE](LICENSE) file.
+details, or consult the [LICENSE](https://github.com/peter88213/nv_fr?tab=GPL-3.0-1-ov-file) file.
